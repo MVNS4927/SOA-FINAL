@@ -1,0 +1,25 @@
+# Build outputs
+**/target/
+build/
+dist/
+
+# Environment files
+.env
+.env.local
+
+# IDE / Eclipse metadata
+.metadata/
+**/.settings/
+**/.classpath
+**/.project
+**/.factorypath
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

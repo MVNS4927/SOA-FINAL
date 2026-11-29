@@ -1,0 +1,10 @@
+**/target/
+**/.metadata/
+**/.settings/
+**/.classpath
+**/.project
+**/.factorypath
+**/.git/
+**/.mvn/
+*.log
+.DS_Store
